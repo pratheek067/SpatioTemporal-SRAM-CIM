@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# RTL simulation
+obj_dir/
+*.vcd
+*.fst
+*.vvp
+
+# Simulation outputs
+*.raw
+*.log
+
+# Datasets and results
+datasets/raw/*
+datasets/processed/*
+results/**/*
+!**/.gitkeep
+
+# PDK installations
+.pdk/
+spice/models/*
+!spice/models/README.md
+
+# Physical design outputs
+physical_design/rtl2gds/runs/
+
+# IDE
+.vscode/
+.idea/
